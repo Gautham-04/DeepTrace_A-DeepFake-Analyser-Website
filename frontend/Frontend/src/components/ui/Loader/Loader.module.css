@@ -1,0 +1,74 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Spinner */
+.spinner {
+  border-radius: 50%;
+  border: 2.5px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  animation: spin 0.72s linear infinite;
+}
+.spinner.sm { width: 20px; height: 20px; }
+.spinner.md { width: 32px; height: 32px; }
+.spinner.lg { width: 48px; height: 48px; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Ring (SVG) */
+.ringTrack {
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: 4;
+}
+.ringFill {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+/* Bars */
+.bars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.bars.sm { height: 18px; }
+.bars.md { height: 28px; }
+.bars.lg { height: 42px; }
+.bar {
+  width: 3px;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--color-accent);
+  transform-origin: bottom;
+}
+
+/* Dots */
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.dot {
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+.dots.sm .dot { width: 6px;  height: 6px;  }
+.dots.md .dot { width: 9px;  height: 9px;  }
+.dots.lg .dot { width: 13px; height: 13px; }
+
+/* Label */
+.label {
+  color: var(--color-text-muted);
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+.label.sm { font-size: 0.75rem;   }
+.label.md { font-size: 0.8125rem; }
+.label.lg { font-size: 0.9375rem; }

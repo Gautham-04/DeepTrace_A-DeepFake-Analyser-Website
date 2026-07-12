@@ -1,0 +1,10 @@
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid; border-radius: 9999px;
+  font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  white-space: nowrap;
+}
+.sm { font-size: 0.6875rem; padding: 3px 8px; }
+.md { font-size: 0.75rem;   padding: 4px 10px; }
+.lg { font-size: 0.875rem;  padding: 6px 14px; }
+.dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }

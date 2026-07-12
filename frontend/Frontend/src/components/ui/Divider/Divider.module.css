@@ -1,0 +1,26 @@
+.horizontal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.vertical {
+  width: 1px;
+  align-self: stretch;
+  background: var(--color-border-subtle);
+}
+
+.line, .lineFull {
+  flex: 1;
+  height: 1px;
+  background: var(--color-border-subtle);
+}
+
+.label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}

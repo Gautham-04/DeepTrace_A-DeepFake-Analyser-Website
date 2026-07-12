@@ -1,0 +1,8 @@
+.wrapper { display: flex; flex-direction: column; gap: 12px; }
+.tabs { display: flex; gap: 4px; padding: 4px; background: rgba(255,255,255,0.04); border-radius: 8px; width: fit-content; }
+.tab { padding: 6px 14px; border-radius: 6px; border: none; background: transparent; color: #8BA3BC; font-size: 0.8125rem; cursor: pointer; transition: all 0.2s; }
+.tab.active { background: rgba(0,245,255,0.12); color: #00F5FF; }
+.frame { position: relative; border-radius: 8px; overflow: hidden; background: #020408; min-height: 200px; }
+.img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.overlay { position: relative; }
+.overlayCam { position: absolute; inset: 0; opacity: 0.55; mix-blend-mode: screen; }

@@ -1,0 +1,5 @@
+.wrapper { border-radius: 8px; overflow: hidden; background: #020408; }
+.img { width: 100%; height: auto; object-fit: contain; display: block; border-radius: 8px; }
+.error { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px; color: #8BA3BC; }
+.error span { font-size: 2rem; color: #FF1744; }
+.error p { font-size: 0.875rem; margin: 0; }

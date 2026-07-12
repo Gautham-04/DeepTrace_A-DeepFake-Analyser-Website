@@ -1,0 +1,8 @@
+.wrapper { display: flex; flex-direction: column; gap: 6px; }
+.track { position: relative; height: 32px; cursor: pointer; }
+.baseline { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); height: 3px; background: rgba(255,255,255,0.06); border-radius: 2px; }
+.marker { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 10px; height: 10px; border-radius: 50%; z-index: 2; }
+.tooltip { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); background: #0D1526; border: 1px solid rgba(0,245,255,0.2); border-radius: 6px; padding: 4px 8px; display: flex; flex-direction: column; align-items: center; gap: 2px; white-space: nowrap; pointer-events: none; }
+.tooltip span { font-size: 0.6875rem; color: #E8F4F8; }
+.labels { display: flex; justify-content: space-between; }
+.labels span { font-size: 0.75rem; color: #8BA3BC; font-variant-numeric: tabular-nums; }

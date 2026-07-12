@@ -1,0 +1,17 @@
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 18px; border-radius: 8px;
+  background: rgba(0,245,255,0.1); border: 1px solid rgba(0,245,255,0.3);
+  color: #00F5FF; font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  transition: background 0.2s;
+}
+.btn:hover:not(:disabled) { background: rgba(0,245,255,0.18); }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.spinner {
+  width: 14px; height: 14px;
+  border: 2px solid rgba(0,245,255,0.3);
+  border-top-color: #00F5FF;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }

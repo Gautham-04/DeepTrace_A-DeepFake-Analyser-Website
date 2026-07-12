@@ -1,0 +1,36 @@
+# docker-compose.yml — DEEPTRACE Full Stack
+# ============================================================
+version: "3.9"
+
+services:
+  backend:
+    build: ./deeptrace-backend
+    container_name: deeptrace-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./deeptrace-backend/models:/app/models:ro
+      - deeptrace-uploads:/app/uploads
+      - deeptrace-logs:/app/logs
+    environment:
+      - DEBUG=false
+      - SECRET_KEY=${SECRET_KEY}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  frontend:
+    build: ./deeptrace-frontend
+    container_name: deeptrace-ui
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  deeptrace-uploads:
+  deeptrace-logs:
