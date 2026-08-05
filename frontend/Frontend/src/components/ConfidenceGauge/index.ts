@@ -1,1 +1,0 @@
-export { ConfidenceGauge } from './ConfidenceGauge';

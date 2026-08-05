@@ -1,1 +1,0 @@
-export { PredictionBadge } from './PredictionBadge';

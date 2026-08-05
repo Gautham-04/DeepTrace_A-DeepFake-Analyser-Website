@@ -1,9 +1,0 @@
-.btn {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 8px 14px; border-radius: 7px; font-size: 0.875rem; cursor: pointer;
-  transition: background 0.2s; border: 1px solid transparent;
-}
-.primary { background: rgba(0,245,255,0.15); border-color: rgba(0,245,255,0.35); color: #00F5FF; }
-.primary:hover { background: rgba(0,245,255,0.25); }
-.ghost { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #8BA3BC; }
-.ghost:hover { background: rgba(255,255,255,0.09); color: #E8F4F8; }

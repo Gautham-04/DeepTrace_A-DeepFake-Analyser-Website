@@ -1,1 +1,0 @@
-export { ConfidenceChart } from './ConfidenceChart';
